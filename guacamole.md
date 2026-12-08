@@ -9,5 +9,6 @@
 ## Instructions
 
 1. Peel the avocado
-2. Put avocado in bow
-3. Add lime l
+2. Put avocado in bowl
+3. Add lime
+4. Add salt
